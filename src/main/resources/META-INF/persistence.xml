@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             version="3.0">
+    <persistence-unit name="PERSISTENCE" transaction-type="RESOURCE_LOCAL">
+
+        <!-- Déclaration des entités -->
+        <class>rachid.gestion_locations_immeubles.Models.Utilisateur</class>
+        <class>rachid.gestion_locations_immeubles.Models.Immeuble</class>
+        <class>rachid.gestion_locations_immeubles.Models.UniteLocation</class>
+        <class>rachid.gestion_locations_immeubles.Models.Locataire</class>
+        <class>rachid.gestion_locations_immeubles.Models.ContratLocation</class>
+        <class>rachid.gestion_locations_immeubles.Models.Paiement</class>
+
+
+        <properties>
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/gestion_location_immeubles_exam_jee"/>
+            <property name="jakarta.persistence.jdbc.user" value="postgres"/>
+            <property name="jakarta.persistence.jdbc.password" value="rachid"/>
+            <property name="jakarta.persistence.jdbc.driver" value="org.postgresql.Driver"/>
+            <property name="hibernate.hbm2ddl.auto" value="update"/>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect"/>
+
+            <property name="hibernate.show_sql" value="true"/>
+            <property name="hibernate.format_sql" value="true"/>
+
+        </properties>
+    </persistence-unit>
+</persistence>
